@@ -1,0 +1,26 @@
+Serialization and Deserialization:
+Serialization:
+Converting Python Object to JSON format so that can be stored in a json file/txt file.
+This is can done using json module (built in module of python).
+Syntax:
+import json
+with open(file_name,"w") as file:
+    json.dump(file,object)
+
+Deserialization:
+Getting python object stored in a file.
+Syntax:
+import json
+with open(file_name,"r") as f:
+    obj = json.load(f)
+
+Project: CLI Based Student Management System
+Features:
+Add Student: Name,Class,Address,ID(Auto Generated)
+Search Student on the basis of their ID.
+Update Student
+Delete Student
+Show all students
+Class based filtering
+
+[{name:"User 1",class:1,address:"lko",id:1},]
